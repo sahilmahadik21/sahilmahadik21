@@ -1,4 +1,4 @@
-## Hi there 👋
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&width=600&lines=Hi+there,+I'm+USERNAME;I+build+cool+stuff;Always+learning)
 
 <!--
 **sahilmahadik21/sahilmahadik21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
